@@ -335,7 +335,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "10E6"}, "freq": 5,
   "signals": [
-    {"id": "BENTAYGA_EOT", "path": "Engine", "fmt": { "len": 8, "max": 195, "min": -60, "add": -60, "nullmax": 193, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
+    {"id": "BENTAYGA_EOT", "path": "Engine", "fmt": { "len": 8, "max": 195, "min": -60, "add": -60, "nullmax": 193, "unit": "celsius" }, "name": "Engine oil temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10E7"}, "freq": 1,
   "signals": [
